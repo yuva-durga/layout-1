@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Showcase Box</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .main {
+      width: 300px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+    }
+
+    .main img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .main h2 {
+      font-size: 18px;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .main p {
+      color: grey;
+      margin: 3px 0;
+    }
+
+    /* ⭐ FIXED HERE - FLEX ADDED */
+    .rate {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .rate button {
+      background-color: green;
+      color: white;
+      border: none;
+      padding: 4px 8px;
+      border-radius: 5px;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      font-weight: bold;
+    }
+
+    .rate img {
+      width: 60px;
+      height: auto;
+    }
+
+    /* ⭐ FIXED HERE - FLEX ADDED */
+    .price {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .price .org {
+      text-decoration: line-through;
+      color: grey;
+    }
+
+    .price h4 {
+      color: green;
+      font-size: 14px;
+    }
+
+    .main h3 {
+      color: rgb(34, 180, 34);
+      margin-top: 10px;
+    }
+
+    .main button.buy {
+      padding: 12px;
+      background-color: rgb(21, 98, 185);
+      color: white;
+      border: none;
+      border-radius: 5px;
+      margin-top: 15px;
+      width: 100%;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="main">
+    <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/smartwatch/w/x/h/-original-imahfa7xspmxemvj.jpeg" alt="">
+    
+    <h2>SAMSUNG Galaxy Watch6 LTE</h2>
+    <p>Graphite Strap, 44mm</p>
+
+    <!-- ⭐ RATING ROW -->
+    <div class="rate">
+      <button>4.3 ★</button>
+      <p>(973)</p>
+      <img src="https://static-assets-web.flixcart.com/fk-p-linchpin-web/fk-cp-zion/img/fa_62673a.png">
+    </div>
+
+    <!-- ⭐ PRICE ROW -->
+    <div class="price">
+      <h2>₹18,999</h2>
+      <p class="org">₹41,999</p>
+      <h4>54% off</h4>
+    </div>
+
+    <h3>Bank Offer</h3>
+
+    <button class="buy">Buy Now</button>
+  </div>
+</body>
+</html>
